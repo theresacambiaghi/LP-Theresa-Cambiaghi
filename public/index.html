@@ -17,7 +17,8 @@
   <header class="site-header">
     <div class="wrap navigation">
       <a href="#inicio" aria-label="O Estúdio Teresa Cambiaghi Pilates, início"><img src="/logo-feira-horizontal.png" alt="O Estúdio Teresa Cambiaghi Pilates"></a>
-      <nav aria-label="Navegação principal">
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true"></span></button>
+      <nav id="main-nav" aria-label="Navegação principal">
         <a href="#inicio">Início</a><a href="#estudio">O estúdio</a><a href="#diferenciais">Diferenciais</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#ambiente">Ambiente</a><a href="#contato">Contato</a>
       </nav>
     </div>
@@ -94,10 +95,10 @@
       <section class="wrap journey">
         <h2>Seu acompanhamento começa<br><strong>antes da primeira aula.</strong></h2>
         <ol class="timeline">
-          <li><img src="/estudio/avaliacao.webp" alt="" loading="lazy"><div><small>Etapa 1</small><h3>Avaliação</h3><p>Conversamos sobre sua rotina, histórico, necessidades, dores e objetivos.</p></div></li>
-          <li><img src="/estudio/planejamento.webp" alt="" loading="lazy"><div><small>Etapa 2</small><h3>Planejamento</h3><p>Definimos uma proposta de acompanhamento adequada ao seu momento.</p></div></li>
-          <li><img src="/estudio/pratica.webp" alt="" loading="lazy"><div><small>Etapa 3</small><h3>Prática</h3><p>Os exercícios são realizados em turmas reduzidas, com orientação próxima.</p></div></li>
-          <li><img src="/estudio/evolucao.webp" alt="" loading="lazy"><div><small>Etapa 4</small><h3>Evolução</h3><p>O acompanhamento é ajustado conforme sua resposta, desenvolvimento e novos objetivos.</p></div></li>
+          <li><span class="timeline-icon icon-assessment" aria-hidden="true"></span><div><small>Etapa 1</small><h3>Avaliação</h3><p>Conversamos sobre sua rotina, histórico, necessidades, dores e objetivos.</p></div></li>
+          <li><span class="timeline-icon icon-planning" aria-hidden="true"></span><div><small>Etapa 2</small><h3>Planejamento</h3><p>Definimos uma proposta de acompanhamento adequada ao seu momento.</p></div></li>
+          <li><span class="timeline-icon icon-practice" aria-hidden="true"></span><div><small>Etapa 3</small><h3>Prática</h3><p>Os exercícios são realizados em turmas reduzidas, com orientação próxima.</p></div></li>
+          <li><span class="timeline-icon icon-progress" aria-hidden="true"></span><div><small>Etapa 4</small><h3>Evolução</h3><p>O acompanhamento é ajustado conforme sua resposta, desenvolvimento e novos objetivos.</p></div></li>
         </ol>
         <a class="button" href="https://wa.me/5561991429900?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20aula%20avaliativa.">Quero começar minha avaliação</a>
       </section>
@@ -132,7 +133,7 @@
 
     <section class="environment" id="ambiente">
       <img src="/estudio/espaco.webp" alt="Estúdio com luz natural e aparelhos de Pilates" loading="lazy">
-      <div><h2>Um espaço para respirar, se movimentar<br> e se sentir bem.</h2><p>Natureza, luz natural, acolhimento e tranquilidade fazem parte da experiência.</p><p>Cada detalhe do estúdio foi pensado para criar um ambiente íntimo, confortável e distante da sensação impessoal das grandes academias.</p></div>
+      <div><h2>Um espaço para <strong>respirar, se movimentar<br> e se sentir bem.</strong></h2><p>Natureza, luz natural, acolhimento e tranquilidade fazem parte da experiência.</p><p>Cada detalhe do estúdio foi pensado para criar um ambiente íntimo, confortável e distante da sensação impessoal das grandes academias.</p></div>
     </section>
 
     <section class="founders">
@@ -141,7 +142,7 @@
         <img src="/estudio/fundadores.webp" alt="" loading="lazy">
         <div><h3>Benefícios</h3><ul><li>Valor congelado por 2 anos</li><li>Benefícios exclusivos</li><li>Atendimento próximo desde o início</li><li>Participação na comunidade de alunos fundadores</li><li>Quantidade limitada de vagas</li></ul></div>
       </div>
-      <div class="founders-bottom"><div class="wrap"><p>Para celebrar a abertura do estúdio, os 30 primeiros alunos poderão fazer parte<br class="desktop-break"> da campanha <strong>Aluno Fundador</strong>, com condições e benefícios especiais.</p><a class="button button-brown" href="https://wa.me/5561991429900?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20a%20campanha%20Aluno%20Fundador.">Quero ser Aluno Fundador</a><span>Limitado aos 30 primeiros alunos</span></div></div>
+      <div class="founders-bottom"><div class="wrap"><div><p>Para celebrar a abertura do estúdio, os 100 primeiros alunos poderão fazer parte<br class="desktop-break"> da campanha <strong>Aluno Fundador</strong>, com condições e benefícios especiais.</p><a class="button button-brown" href="https://wa.me/5561991429900?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20a%20campanha%20Aluno%20Fundador.">Quero ser Aluno Fundador</a></div><span>Limitado aos 100 primeiros alunos</span></div></div>
     </section>
 
     <section class="wrap hours" id="horarios">
@@ -155,12 +156,22 @@
 
     <section class="wrap testimony-heading" aria-labelledby="depoimentos">
       <h2 id="depoimentos">Movimentos que também transformam histórias.</h2>
-      <div class="reviews-grid">
-        <figure><span aria-hidden="true">HC</span><div><blockquote>“Além de tudo, o lugar é ótimo.”</blockquote><figcaption>Helena Costa</figcaption></div></figure>
-        <figure><span aria-hidden="true">DB</span><div><blockquote>“Excelentes profissionais, ambiente cercado de área verde”</blockquote><figcaption>Daniela Boianovsky</figcaption></div></figure>
-        <figure><span aria-hidden="true">MA</span><div><blockquote>“A sensação que se tem é de estar numa varanda de casa.”</blockquote><figcaption>Marilane Guedes de Amorim</figcaption></div></figure>
+      <div class="reviews-grid" id="reviews-track" aria-label="Avaliações públicas do Google" tabindex="0">
+        <figure><span class="review-avatar" aria-hidden="true">HC<img src="https://lh3.googleusercontent.com/a-/ALV-UjWxinuLgX-uGrxXWCy-t6HXIAc2bYZvl435Wv5s5xg_2CjtpZwSfQ=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Helena Costa</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Além de tudo, o lugar é ótimo.”</blockquote></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">DB<img src="https://lh3.googleusercontent.com/a/ACg8ocIvPKX_G2EF2TND3vDyP9tXtY60V3BwXaYvYPjVsi-E3nHX7Q=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Daniela Boianovsky</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Excelentes profissionais, ambiente cercado de área verde”</blockquote></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">MA<img src="https://lh3.googleusercontent.com/a/ACg8ocJi6eDVm4eQxhfvldwvI8XCB6bNxXmsonBHeLs_lW9xMvqBMA=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Marilane Guedes de Amorim</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“A sensação que se tem é de estar numa varanda de casa.”</blockquote></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">PS<img src="https://lh3.googleusercontent.com/a-/ALV-UjX7ohdFsSewOT1rHbHhhHA83XPwaBgod3Jlq8ksjlEabDKqVmZrdw=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Paula Santana (Parp)</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Pratica Pilates no Rio desde 2003 e elogiou o trabalho da Theresa ao conhecer o estúdio em Brasília.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">FR<img src="https://lh3.googleusercontent.com/a/ACg8ocKt8WQoQp02m6k0hnddymkiI_s61lc4aMQnMHQcJPpLkziilA=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Fernanda Reis</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Recomendou o estúdio pela tranquilidade, pelo contato com a natureza e pela qualidade da equipe.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">PA<img src="https://lh3.googleusercontent.com/a/ACg8ocJ7vAtenG4Cq2Acq22b-2Rbuf17BoahpBv77Ye_Cd7KiGZDjQ=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Patricia Arruda</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Elogiou a equipe e o ambiente, que achou bonito e agradável, e destacou o estúdio entre os de Brasília.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">JR<img src="https://lh3.googleusercontent.com/a/ACg8ocKxpcGDgc5gC91yYfSGBd5RA4pZopd4fZDcvUPobncqx3iYwA=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Júlia B. Rios</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Gostou do espaço e elogiou os profissionais de Pilates.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">AI<img src="https://lh3.googleusercontent.com/a-/ALV-UjVn_BWBlTDgIJmC2GrOZaoH88p1Y36St1-ao0J9tUHBy1szyEk4Qw=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Adriana Isaac</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Destacou o espaço, as pessoas e o profissionalismo da equipe.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">YV<img src="https://lh3.googleusercontent.com/a-/ALV-UjXGHASCgZREJOAYihp-sXoln317_DBjTKxxHSisGwOwsX3P5a77=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Yana Veiga</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Recomendou o estúdio pelo ambiente acolhedor e pelo cuidado no atendimento.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">HS<img src="https://lh3.googleusercontent.com/a-/ALV-UjVoZFaeQI-njBVAy2Z1eWKZybCyRbS6W1lQZ4oKIw4rKinMJLKe=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Heloisa Salgueiro</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Contou que, logo no início, gostou da abordagem da equipe e do atendimento num ambiente descontraído.</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">MT<img src="https://lh3.googleusercontent.com/a-/ALV-UjWbzSCnoo_Dm-EyGtjvtUNLuPtFlXM5HrcJOCdMph33i7cXlf2F=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Maria Rosa Teixeira</p><span class="review-stars" role="img" aria-label="4 de 5 estrelas">★★★★☆</span><p class="review-summary">Avaliação sem comentário</p></div></figure>
+        <figure><span class="review-avatar" aria-hidden="true">KF<img src="https://lh3.googleusercontent.com/a-/ALV-UjUnvWabA2n5VucA8wbsurgeimESw6CksxfRRBU-K_TgVXReX2avUQ=w72-h72-p-rp-mo-br100" alt="" loading="lazy" referrerpolicy="no-referrer" hidden></span><div><p class="review-author">Katia Freitas</p><span class="review-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span><p class="review-summary">Avaliação sem comentário</p></div></figure>
       </div>
-      <a class="reviews-link" href="https://www.google.com/maps?cid=15063279252889735381" target="_blank" rel="noopener noreferrer">Leia as avaliações completas no Google Maps</a>
+      <p class="reviews-source">Avaliações do Google · trechos e resumos dos comentários</p>
+      <div class="reviews-controls" hidden><button type="button" data-review-step="-1" aria-label="Avaliação anterior" aria-controls="reviews-track">←</button><button type="button" data-review-step="1" aria-label="Próxima avaliação" aria-controls="reviews-track">→</button></div>
     </section>
 
     <section class="faq">
@@ -187,7 +198,7 @@
   <footer class="site-footer">
     <div class="wrap footer-panel">
       <img src="/logo-feira-horizontal.png" alt="O Estúdio Teresa Cambiaghi Pilates" loading="lazy">
-      <div class="footer-contact"><div class="social"><a href="https://www.instagram.com/theresacambiaghipilates/" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://wa.me/5561991429900" aria-label="WhatsApp"><img src="/icons/whatsapp.svg" alt=""></a></div><a href="tel:+5561991429900">(61) 99142-9900</a><a href="https://www.google.com/maps?cid=15063279252889735381">SMDB, conjunto 5, lote 7, casa A<br>Lago Sul, Brasília–DF</a></div>
+      <div class="footer-contact"><div class="social"><a href="https://www.instagram.com/theresacambiaghipilates/" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div><a class="footer-phone" href="https://wa.me/5561991429900"><span aria-hidden="true"></span>(61) 99142-9900</a><a class="footer-address" href="https://www.google.com/maps?cid=15063279252889735381">SMDB, conjunto 5, lote 7, casa A<br>Lago Sul, Brasília–DF</a></div>
       <nav aria-label="Navegação do rodapé"><a href="#inicio">Início</a><a href="#estudio">O estúdio</a><a href="#diferenciais">Diferenciais</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#ambiente">Ambiente</a><a href="#contato">Contato</a></nav>
     </div>
     <p>Desenvolvido por Jarbis © 2026 O Estúdio Teresa Cambiaghi Pilates. Todos os direitos reservados.</p>
