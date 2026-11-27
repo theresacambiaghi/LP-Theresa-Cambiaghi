@@ -1,7 +1,7 @@
 const gallery = document.querySelector(".service-gallery");
 const cards = [...gallery.querySelectorAll("article")];
 const controls = document.querySelector(".gallery-controls");
-let activeIndex = 1;
+let activeIndex = 0;
 
 function showService(index) {
   activeIndex = (index + cards.length) % cards.length;
@@ -10,6 +10,7 @@ function showService(index) {
     const previousOffset = Number(card.dataset.position);
     card.classList.toggle("wrap-slide", Math.abs(previousOffset - offset) > 1);
     card.dataset.position = offset;
+    card.classList.toggle("offstage", offset > 2);
     card.classList.toggle("active", offset === 0);
     card.setAttribute("aria-hidden", offset !== 0);
   });
